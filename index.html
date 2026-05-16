@@ -15,6 +15,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="preload" href="assets/hero-bg.jpg" as="image" />
   </head>
   <body>
     <header class="site-header">
@@ -31,7 +32,7 @@
     </header>
 
     <main id="top">
-      <section class="hero section-inner" aria-labelledby="hero-title">
+      <section class="hero section-inner" id="home" aria-labelledby="hero-title">
         <div class="hero-grid">
           <div>
             <p class="hero-kicker">Documentary · Field sound · Editorial</p>
@@ -51,10 +52,10 @@
           </div>
           <figure class="hero-visual reveal">
             <img
-              src="assets/portrait.jpg"
-              width="1236"
-              height="1600"
-              alt="Yolanda Lu — profile and visual introduction"
+              src="assets/hero-bg.jpg"
+              width="791"
+              height="1024"
+              alt="Yolanda Lu — introduction: bio, ethics, and plan"
               loading="eager"
               decoding="async"
             />
@@ -200,71 +201,60 @@
               </div>
             </article>
 
-            <article class="work-card reveal">
-              <div class="work-media">
-                <iframe
-                  src="https://www.youtube-nocookie.com/embed/FpbFTREyCzs?rel=0&modestbranding=1"
-                  title="day dream"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  allowfullscreen
-                  loading="lazy"
-                ></iframe>
-              </div>
-              <div class="work-body">
-                <span class="work-index">(06)</span>
-                <h3 class="work-title">day dream</h3>
-                <div class="work-tags">
-                  <span class="tag">Short</span>
+            <article class="work-card work-card--featured work-card--duo reveal">
+              <div class="work-duo-grid">
+                <div class="work-duo-col">
+                  <div class="work-media">
+                    <iframe
+                      src="https://www.youtube-nocookie.com/embed/FpbFTREyCzs?rel=0&modestbranding=1"
+                      title="day dream"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      referrerpolicy="strict-origin-when-cross-origin"
+                      allowfullscreen
+                      loading="lazy"
+                    ></iframe>
+                  </div>
+                  <div class="work-body">
+                    <span class="work-index">(06)</span>
+                    <h3 class="work-title">day dream</h3>
+                    <div class="work-tags">
+                      <span class="tag">Short</span>
+                    </div>
+                    <p class="work-desc">A drifting, imagistic short — light, memory, and interior space.</p>
+                    <div class="work-actions">
+                      <a class="btn btn--ghost" href="https://youtu.be/FpbFTREyCzs" target="_blank" rel="noopener noreferrer">Open on YouTube</a>
+                    </div>
+                  </div>
                 </div>
-                <p class="work-desc">A drifting, imagistic short — light, memory, and interior space.</p>
-                <div class="work-actions">
-                  <a class="btn btn--ghost" href="https://youtu.be/FpbFTREyCzs" target="_blank" rel="noopener noreferrer">Open on YouTube</a>
+                <div class="work-duo-col">
+                  <figure class="hero-visual work-duo-visual">
+                    <img
+                      src="assets/just-a-normal-day.jpg"
+                      width="768"
+                      height="1024"
+                      alt="Just a normal day — documentary poster by Zirong Lu"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </figure>
+                  <div class="work-body">
+                    <span class="work-index">(07)</span>
+                    <h3 class="work-title">Just a normal day</h3>
+                    <div class="work-tags">
+                      <span class="tag">Documentary</span>
+                      <span class="tag">Print</span>
+                    </div>
+                    <p class="work-desc">
+                      A five-minute poetic self-portrait — ordinary scenes as inner landscape, inspired by Agnès Varda.
+                    </p>
+                    <div class="work-actions">
+                      <a class="btn btn--ghost" href="assets/just-a-normal-day.jpg" target="_blank" rel="noopener noreferrer">View poster</a>
+                    </div>
+                  </div>
                 </div>
               </div>
             </article>
 
-            <article class="work-card work-card--tall reveal">
-              <div class="work-media" style="background: radial-gradient(circle at 30% 20%, #2a2a2a, #0c0c0c)">
-                <audio controls preload="metadata" title="About universe">
-                  <source src="assets/about-universe.mp3" type="audio/mpeg" />
-                </audio>
-              </div>
-              <div class="work-body">
-                <span class="work-index">(07)</span>
-                <h3 class="work-title">About universe</h3>
-                <div class="work-tags">
-                  <span class="tag">Audio portrait</span>
-                  <span class="tag">Sound</span>
-                </div>
-                <p class="work-desc">One-minute scale listening piece — texture, voice, and room tone as documentary material.</p>
-              </div>
-            </article>
-
-            <article class="work-card work-card--tall reveal">
-              <div class="work-media work-media--image">
-                <img
-                  src="assets/just-a-normal-day.jpg"
-                  width="1500"
-                  height="2000"
-                  alt="Just a normal day — print layout"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="work-body">
-                <span class="work-index">(08)</span>
-                <h3 class="work-title">Just a normal day</h3>
-                <div class="work-tags">
-                  <span class="tag">Print</span>
-                  <span class="tag">Layout</span>
-                </div>
-                <p class="work-desc">Print-forward work — editorial layout and image composition.</p>
-                <div class="work-actions">
-                  <a class="btn btn--ghost" href="assets/just-a-normal-day.jpg" target="_blank" rel="noopener noreferrer">View full image</a>
-                </div>
-              </div>
-            </article>
           </div>
         </div>
       </section>

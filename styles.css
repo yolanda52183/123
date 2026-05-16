@@ -169,14 +169,19 @@ main > section {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-  gap: clamp(32px, 6vw, 72px);
-  align-items: end;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(28px, 5vw, 56px);
+  align-items: start;
 }
 
 @media (max-width: 900px) {
   .hero-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    max-width: min(100%, 520px);
+    margin: 0 auto;
   }
 }
 
@@ -230,14 +235,16 @@ main > section {
   overflow: hidden;
   border: 1px solid var(--border);
   background: var(--bg-elevated);
-  box-shadow: 0 28px 80px rgba(18, 17, 16, 0.12);
+  box-shadow: 0 28px 80px rgba(18, 17, 16, 0.1);
 }
 
 .hero-visual img {
   width: 100%;
   height: auto;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
+  display: block;
+  aspect-ratio: 791 / 1024;
+  object-fit: contain;
+  object-position: center top;
 }
 
 .section-label {
@@ -311,6 +318,51 @@ main > section {
 
 .work-card--featured {
   grid-column: span 12;
+}
+
+.work-card--duo {
+  display: block;
+}
+
+.work-duo-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(20px, 3vw, 32px);
+  align-items: start;
+}
+
+.work-duo-col {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.work-duo-col .work-media {
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.work-duo-col .work-body {
+  flex: 1;
+}
+
+.work-duo-visual {
+  margin: 0;
+  width: 100%;
+}
+
+.work-duo-visual img {
+  aspect-ratio: 768 / 1024;
+}
+
+@media (max-width: 900px) {
+  .work-duo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .work-duo-visual {
+    max-width: min(100%, 520px);
+    margin: 0 auto;
+  }
 }
 
 @media (max-width: 900px) {
